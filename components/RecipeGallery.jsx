@@ -11,7 +11,7 @@ export default function RecipeGallery({ onRecipeSelect}) {
   const [recipes, setRecipes] = useState([]) // ✅ you missed this
   const [loading, setLoading] = useState(true)
 
-  const BACKEND_API = process.env.NEXT_PUBLIC_BACKEND_CALL || "http://localhost:5000"
+  const BACKEND_API = process.env.NEXT_PUBLIC_BACKEND_CALL || "https://backend-w5t0.onrender.com"
 
   useEffect(() => {
     fetch(`${BACKEND_API}/api/recipes`)
