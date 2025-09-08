@@ -37,7 +37,7 @@ export default function RecipeDetail({ recipeId, onBack }) {
   const token = localStorage.getItem("token") // assumes JWT is stored in localStorage
 
   try {
-    const response = await fetch("http://localhost:5000/api/comments", {
+    const response = await fetch("https://backend-w5t0.onrender.com/api/comments", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
